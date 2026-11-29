@@ -1,5 +1,5 @@
 # EX No.4.1. CUT SECTION OF SOLIDS
-## DATE:
+## DATE: 28.11.26
 
 ## AIM
 To create the solid model from given drawing and section the solid model
@@ -11,36 +11,36 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+Step 1: Create Sketch for the oval base
+Click Create Sketch on the XY (top) plane. Use Center Diameter Circle to draw R15 (Ø30) circles at 35 mm left and right of the origin. Draw a Ø50 circle at the origin. Join the circles with Line and add Constrain > Tangent at each joint. Then use Trim to remove the inner arcs and Sketch Dimension (press D) to lock the sizes.
 
-![image](https://user-images.githubusercontent.com/113594316/198825274-c6a8d3ee-fb19-4641-b915-8d2e000c40a8.png)
+Step 2: Add the mounting holes with Circle
+In the same sketch, use Center Diameter Circle to draw a Ø12 hole at the centre of each R15 end, concentric with the arcs. Click Finish Sketch.
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+Step 3: Make the base with Extrude
+Use Extrude on the oval profile (not the holes) by 10 mm. Choose New Body.
 
-![image](https://user-images.githubusercontent.com/113594316/198825282-0d3de4b8-b6d9-446a-ae2a-461955057399.png)
+Step 4: Raise the boss with Circle and Extrude
+Use Create Sketch on the top face of the base. Draw a Center Diameter Circle of Ø50 at the origin and click Finish Sketch. Then use Extrude by 18 mm with Join, so the total height is 28.
 
-5.	Use inspect feature to measure the dimensions of sketch.
+Step 5: Drill the bore with Circle and Extrude Cut
+Use Create Sketch on the top face of the boss and draw a Ø20 Center Diameter Circle at the centre. Click Finish Sketch, then use Extrude with the Cut operation and All as the extent, so it goes right through the base.
 
-![image](https://user-images.githubusercontent.com/113594316/198825301-194365b4-69d2-42ad-8545-a68d3ca1f442.png)
+Step 6: Cut the counterbore with Circle and Extrude Cut
+Use Create Sketch on the top face of the boss again and draw a Ø30 Center Diameter Circle. Click Finish Sketch, then use Extrude with Cut by 6 mm. This gives the stepped recess at the top.
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+Step 7: Drill the side hole with Offset Plane, Circle and Extrude Cut
+Use Offset Plane or sketch on the Front plane. Draw a Ø6 Center Diameter Circle about 12 mm below the top of the boss, on the centreline. Click Finish Sketch, then use Extrude with Cut, pushing from the outside of the boss in until it meets the bore.
 
-![image](https://user-images.githubusercontent.com/113594316/198825314-b90f6aba-da26-4f0d-8d61-a03e8ad0d765.png)
-
-7.Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198825328-205fac21-1322-4d67-894b-6fd92e454e26.png)
-
-8.Use revolve option to convert 2D to 3D.
-
-![image](https://user-images.githubusercontent.com/113594316/198825337-455049de-f053-48b8-9dd0-ebeb189c0dde.png)
+Step 8: Draft the views
+After finishing the model, switch to Drawing mode (Design > Drawing > From Design) and create a drawing with ISO standard, mm units and A3 sheet size. Place the front, side, top and isometric views and add the dimensions.
 
 ## INPUT:
 ![image](https://user-images.githubusercontent.com/113594316/198825351-b514a4e7-06af-4ee0-8197-e8267749f8a8.png)
 
 ## OUTPUT:
+[EXP 4.1 DRAWING.pdf](https://github.com/user-attachments/files/35579482/EXP.4.1.DRAWING.pdf)
+
 
 ## RESULT:
 
