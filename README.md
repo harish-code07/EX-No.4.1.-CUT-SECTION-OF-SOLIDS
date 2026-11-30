@@ -14,6 +14,7 @@ To create the solid model from given drawing and section the solid model
 Step 1: Create Sketch for the oval base
 Click Create Sketch on the XY (top) plane. Use Center Diameter Circle to draw R15 (Ø30) circles at 35 mm left and right of the origin. Draw a Ø50 circle at the origin. Join the circles with Line and add Constrain > Tangent at each joint. Then use Trim to remove the inner arcs and Sketch Dimension (press D) to lock the sizes.
 
+
 Step 2: Add the mounting holes with Circle
 In the same sketch, use Center Diameter Circle to draw a Ø12 hole at the centre of each R15 end, concentric with the arcs. Click Finish Sketch.
 
