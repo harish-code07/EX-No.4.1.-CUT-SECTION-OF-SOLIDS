@@ -49,7 +49,7 @@ After finishing the model, switch to Drawing mode (Design > Drawing > From Desig
 ![image](https://user-images.githubusercontent.com/113594316/198825351-b514a4e7-06af-4ee0-8197-e8267749f8a8.png)
 
 ## OUTPUT:
-[EXP 4.1 DRAWING.pdf](https://github.com/user-attachments/files/35579482/EXP.4.1.DRAWING.pdf)
+<img width="1162" height="813" alt="image" src="https://github.com/user-attachments/assets/607ef3c9-2dd0-40e4-a577-d2748572d1e7" />
 
 
 ## RESULT:
