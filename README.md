@@ -18,8 +18,10 @@ Click Create Sketch on the XY (top) plane. Use Center Diameter Circle to draw R1
 Step 2: Add the mounting holes with Circle
 In the same sketch, use Center Diameter Circle to draw a Ø12 hole at the centre of each R15 end, concentric with the arcs. Click Finish Sketch.
 
+
 Step 3: Make the base with Extrude
 Use Extrude on the oval profile (not the holes) by 10 mm. Choose New Body.
+
 
 Step 4: Raise the boss with Circle and Extrude
 Use Create Sketch on the top face of the base. Draw a Center Diameter Circle of Ø50 at the origin and click Finish Sketch. Then use Extrude by 18 mm with Join, so the total height is 28.
